@@ -6,6 +6,13 @@ Ward-Beck Systems sub-assembly SA14-140. A circuit-board assembly used inside mo
 
 [M475](https://wardbecksystems.github.io/WBSps.ca/PAGES/M475.html) · [M475A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M475A.html)
 
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
+| [MANUALS/](MANUALS/) | parts lists, manual pages |
+| [OCR/](OCR/) | the note of every file |
+
 ## Variants
 
 Drawing numbers read `14-140-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
