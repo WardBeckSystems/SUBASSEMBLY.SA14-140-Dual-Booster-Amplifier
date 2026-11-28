@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-140. A circuit-board assembly used inside mo
 
 [M475](https://wardbecksystems.github.io/WBSps.ca/PAGES/M475.html) · [M475A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M475A.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1986 - M475A - 14-140-02-001 - ALL CAPCITORS ARE.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/MONITORING/M475A/1986%20-%20M475A%20-%2014-140-02-001%20-%20ALL%20CAPCITORS%20ARE.jpg)
